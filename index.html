@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Professional portfolio of Mohamed Alsakaf, Senior .NET Developer and Technical Lead.">
+  <title>Mohamed Alsakaf | Senior .NET Developer</title>
+  <style>
+    :root{--navy:#10243a;--blue:#1769aa;--sky:#eaf4fc;--ink:#203044;--muted:#617286;--white:#fff;--line:#dce5ee}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;color:var(--ink);line-height:1.65;background:#f7f9fc}
+    a{color:var(--blue);text-decoration:none} a:hover{text-decoration:underline}
+    .wrap{width:min(1080px,92%);margin:auto}
+    header{background:var(--navy);color:white;padding:18px 0;position:sticky;top:0;z-index:5}
+    nav{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
+    .brand{font-weight:750;letter-spacing:.2px;color:white;font-size:1.05rem}
+    .navlinks{display:flex;gap:20px;flex-wrap:wrap}.navlinks a{color:#e8f1fa;font-size:.93rem}
+    .hero{background:linear-gradient(120deg,#10243a,#174f7e);color:white;padding:82px 0 76px}
+    .eyebrow{text-transform:uppercase;letter-spacing:2px;color:#a9d5f8;font-size:.78rem;font-weight:700}
+    h1{font-size:clamp(2.25rem,5vw,3.8rem);line-height:1.12;margin:14px 0}
+    .hero p{font-size:1.12rem;max-width:760px;color:#e4edf6}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+    .btn{display:inline-block;padding:11px 18px;border-radius:8px;font-weight:700;background:white;color:var(--navy)}
+    .btn.outline{border:1px solid #b8d7f0;background:transparent;color:white}
+    section{padding:58px 0}.section-title{font-size:1.8rem;color:var(--navy);margin:0 0 8px}
+    .lead{color:var(--muted);margin:0 0 28px;max-width:780px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .card{background:white;border:1px solid var(--line);border-radius:13px;padding:21px;box-shadow:0 5px 18px rgba(16,36,58,.04)}
+    .card h3{margin:0 0 8px;color:var(--navy);font-size:1.05rem}.card p{margin:0;color:var(--muted)}
+    .skills{display:flex;flex-wrap:wrap;gap:10px}
+    .tag{background:var(--sky);color:#174f7e;border:1px solid #d4e8f8;border-radius:999px;padding:7px 12px;font-size:.9rem}
+    .project{border-left:4px solid var(--blue)}
+    .project ul{margin:12px 0 0;padding-left:19px;color:var(--muted)}
+    .timeline{display:grid;gap:14px}.timeline .card{padding:18px 22px}
+    .contact{background:var(--navy);color:white}.contact .section-title{color:white}.contact .lead{color:#d4e1ed}
+    .contact a{color:#b8ddfa}.contact-card{background:#18334e;border:1px solid #35516c}
+    footer{padding:22px 0;text-align:center;color:var(--muted);font-size:.9rem}
+    @media(max-width:760px){.grid{grid-template-columns:1fr}.hero{padding:60px 0}.navlinks{gap:12px}.navlinks a{font-size:.85rem}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="#home">MOHAMED ALSAKAF</a>
+      <div class="navlinks">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a>
+        <a href="#projects">Projects</a><a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="wrap">
+      <div class="eyebrow">Professional Portfolio</div>
+      <h1>Mohamed Alsakaf</h1>
+      <h2 style="font-size:clamp(1.15rem,2.6vw,1.65rem);font-weight:500;margin:0">Senior .NET Developer | Technical Lead | Azure Technologies</h2>
+      <p>Experienced software professional with 14+ years of experience in .NET development, enterprise application support, production operations, and insurance-domain systems. Focused on reliable solutions, application performance, and continuous improvement.</p>
+      <div class="actions">
+        <a class="btn" href="mailto:mohamed.alsakaf@gmail.com">Contact Me</a>
+        <a class="btn outline" href="https://www.linkedin.com/in/mohamed-alsakaf-98a9a938" target="_blank" rel="noopener">View LinkedIn Profile</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <h2 class="section-title">About Me</h2>
+      <p class="lead">I am a .NET professional with extensive experience supporting and enhancing enterprise applications. My background includes development, technical coordination, production support, incident troubleshooting, and collaboration with cross-functional teams to maintain business-critical services.</p>
+      <div class="grid">
+        <article class="card"><h3>Core Experience</h3><p>14+ years working across the .NET technology stack, from software development through senior engineering and technical leadership responsibilities.</p></article>
+        <article class="card"><h3>Domain Knowledge</h3><p>Insurance and enterprise business applications, including document generation, integrations, and application support workflows.</p></article>
+        <article class="card"><h3>Engineering Focus</h3><p>Maintainable code, production stability, root-cause analysis, SQL performance, monitoring, and dependable delivery.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" style="background:#eef3f8">
+    <div class="wrap">
+      <h2 class="section-title">Technical Skills</h2>
+      <p class="lead">Technologies and tools across application development, cloud, databases, and delivery.</p>
+      <div class="skills">
+        <span class="tag">C#</span><span class="tag">.NET Framework</span><span class="tag">.NET Core</span>
+        <span class="tag">.NET 7 / 8</span><span class="tag">ASP.NET Core</span><span class="tag">Web API</span>
+        <span class="tag">ASP.NET MVC</span><span class="tag">WCF</span><span class="tag">LINQ</span>
+        <span class="tag">Entity Framework / EF Core</span><span class="tag">ADO.NET</span>
+        <span class="tag">SQL Server</span><span class="tag">Oracle</span><span class="tag">JavaScript</span>
+        <span class="tag">Azure Blob Storage</span><span class="tag">Azure Service Bus</span>
+        <span class="tag">Application Insights</span><span class="tag">Azure DevOps</span>
+        <span class="tag">CI/CD</span><span class="tag">Jenkins</span><span class="tag">Git</span>
+        <span class="tag">SonarQube</span><span class="tag">AppDynamics</span><span class="tag">Splunk</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="wrap">
+      <h2 class="section-title">Professional Experience</h2>
+      <p class="lead">A career progression across software engineering, technical coordination, and enterprise production support.</p>
+      <div class="timeline">
+        <article class="card">
+          <h3>Senior .NET Engineering & Production Support</h3>
+          <p>Enterprise technology services | 14+ years</p>
+          <ul>
+            <li>Developed and supported business-critical applications using Microsoft .NET technologies.</li>
+            <li>Worked across development, individual-contributor, on-site coordination, technical lead, and senior engineering responsibilities.</li>
+            <li>Investigated production incidents using application logs, monitoring tools, SQL diagnostics, and cross-team coordination.</li>
+            <li>Contributed to application stability, performance improvements, and permanent fixes for recurring issues.</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Education</h3>
+          <p>Master of Computer Applications (MCA) — Jamal Mohamed College, Tiruchirappalli</p>
+          <p style="margin-top:5px">Graduated in 2005</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" style="background:#eef3f8">
+    <div class="wrap">
+      <h2 class="section-title">Selected Project Experience</h2>
+      <p class="lead">Representative enterprise insurance application areas. Project details are summarized at a high level.</p>
+      <div class="grid">
+        <article class="card project">
+          <h3>Titan</h3>
+          <p>Insurance application supporting benefit premium and illustration document workflows, with integrations to related services.</p>
+        </article>
+        <article class="card project">
+          <h3>MultiLife (MLab)</h3>
+          <p>Connected application workflows consuming services and data exposed by the Titan platform.</p>
+        </article>
+        <article class="card project">
+          <h3>AUS & eDelivery</h3>
+          <p>Insurance-related integration and document delivery workflows, including electronic and physical delivery channels.</p>
+        </article>
+      </div>
+      <div class="card" style="margin-top:16px">
+        <h3>Production Support & Reliability</h3>
+        <p>Experience with incident triage, API troubleshooting, HTTP 4xx/5xx investigation, SQL query analysis, deadlock diagnosis, application monitoring, and coordination with DBAs and business stakeholders.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="strengths">
+    <div class="wrap">
+      <h2 class="section-title">Professional Strengths</h2>
+      <div class="grid">
+        <article class="card"><h3>Problem Solving</h3><p>Structured troubleshooting and root-cause analysis for complex application issues.</p></article>
+        <article class="card"><h3>Collaboration</h3><p>Coordination with developers, DBAs, product owners, and business stakeholders.</p></article>
+        <article class="card"><h3>Quality & Ownership</h3><p>Focus on software quality, customer appreciation, knowledge sharing, and long-term fixes.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <h2 class="section-title">Let's Connect</h2>
+      <p class="lead">Open to relevant opportunities in Senior .NET Development, Technical Lead, Azure-focused development, and enterprise application support.</p>
+      <div class="grid">
+        <article class="card contact-card"><h3 style="color:white">Email</h3><a href="mailto:mohamed.alsakaf@gmail.com">mohamed.alsakaf@gmail.com</a></article>
+        <article class="card contact-card"><h3 style="color:white">LinkedIn</h3><a href="https://www.linkedin.com/in/mohamed-alsakaf-98a9a938" target="_blank" rel="noopener">linkedin.com/in/mohamed-alsakaf-98a9a938</a></article>
+        <article class="card contact-card"><h3 style="color:white">Location</h3><p style="color:#d4e1ed">India</p></article>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">© <span id="year">2026</span> Mohamed Alsakaf. All rights reserved.</div></footer>
+</body>
+</html>
